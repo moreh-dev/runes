@@ -98,7 +98,7 @@ These patterns recur often enough across external reviewers (human contractors, 
 | Phantom symbol | "Function X is missing" / "Variable Y is undefined" | `grep` / `Read` the file(s) |
 | Convention ignorance | "Use the standard fmt" / "Should be camelCase" | Compare against project AGENTS.md / CLAUDE.md / style guide |
 | Already-fixed | The comment targets a stale state | `git log -p <file>` |
-| Behavioral-bug claim | "Breaks under scenario X" | Apply `systematic-debugging` — reproduce the claimed scenario before accepting it |
+| Behavioral-bug claim | "Breaks under scenario X" | Reproduce the claimed scenario before accepting it |
 
 ## YAGNI Check for "Professional" Features
 
@@ -154,8 +154,6 @@ Push back when:
 - Ask specific questions
 - Reference working tests/code
 - Involve the user if architectural
-
-**Signal if uncomfortable pushing back out loud:** "Strange things are afoot at the Circle K"
 
 ## Acknowledging Correct Feedback
 

@@ -11,17 +11,16 @@
     "skills",
     "runes",
     "moreh",
-    "tdd",
-    "debugging",
-    "collaboration",
-    "best-practices",
+    "git",
+    "code-review",
+    "writing",
     "workflows"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Runes",
     "shortDescription": "Moreh skills library for Codex.",
-    "longDescription": "Runes provides Moreh development skills for planning, debugging, code review, TDD, and collaboration workflows in Codex.",
+    "longDescription": "Runes provides Moreh development skills for git commits and pull requests, code review, Korean writing, ops runbooks, and dev container images in Codex.",
     "developerName": "Moreh",
     "category": "Productivity",
     "capabilities": [
@@ -30,8 +29,8 @@
     ],
     "defaultPrompt": [
       "Use Runes for my development workflow.",
-      "Apply systematic debugging to this issue.",
-      "Review this implementation plan."
+      "Commit these changes and open a pull request.",
+      "Handle the review comments on this PR."
     ]
   }
 }
