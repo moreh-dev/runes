@@ -56,9 +56,11 @@ description: Use when writing or updating an ops runbook — a wiki page someone
 
 ## MCP 사용
 
+Atlassian MCP의 두 도구를 쓴다. 도구 이름 앞의 접두사는 설치 방식에 따라 다르다.
+
 ```
-mcp__atlassian__getConfluencePage     contentFormat: markdown 으로 읽는다
-mcp__atlassian__updateConfluencePage  contentFormat: markdown, versionMessage 필수
+getConfluenceContent     detail: full. content_format 은 고칠 때 쓸 형식(html 또는 markdown)과 맞춘다
+updateConfluenceContent  읽을 때 받은 snapshotToken 을 넘긴다. versionMessage 필수
 ```
 
 `versionMessage` 에는 **무엇을 왜 바꿨는지** 한 줄. `수정` 말고 `미러 주기 정정 — 10분 → 1분 (API 실측)`.
