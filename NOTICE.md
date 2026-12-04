@@ -1,9 +1,10 @@
 This repository contains moreh-specific agent skills.
 
-The initial skills in `plugins/runes/skills/` were copied or adapted from `obra/superpowers`:
+The `receiving-code-review` skill, and `receiving-code-review-auto` split from it, in `skills/`
+and `plugins/runes/skills/` were adapted from `obra/superpowers`:
 https://github.com/obra/superpowers
 
-Skills copied from upstream commit:
+Adapted from upstream commit:
 f2cbfbefebbfef77321e4c9abc9e949826bea9d7
 
 Original Superpowers material:

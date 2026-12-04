@@ -11,8 +11,6 @@ An image tag is a mutable pointer, not the image itself. When you push new conte
 
 **Core principle:** New content deserves a new tag. Reusing a tag for different content is what silently orphans layers.
 
-**Announce at start:** "I'm using the building-dev-images skill to avoid orphaning image layers."
-
 ## When to Use
 
 - Building or pushing an image for a dev/test/iteration deploy (not a released artifact).
